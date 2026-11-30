@@ -1,0 +1,27 @@
+# build output
+.build/
+build/
+*.app
+*.dmg
+.swiftpm/
+xcuserdata/
+DerivedData/
+
+# never commit anything that came off a card
+*.img
+*.dd
+*.iso
+*.se2
+SecondShot */
+recovered/
+
+# signing material
+*.p12
+*.pem
+*.key
+*.cer
+
+# misc
+.DS_Store
+*.log
+.env
