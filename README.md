@@ -25,11 +25,12 @@ Still in progress, I keep updating it.
 - [x] November 2026: switched to Swift, first version with the app, command line tool and tests
 - [ ] **Doing now:** testing with real SD cards and USB drives
 - [ ] Real RAW files from different cameras
-- [ ] First release with a download
+- [x] Early version as a download
+- [ ] First proper release
 - [ ] Video previews
 - [ ] Windows, maybe
 
-Until the real card tests are done, treat it as an early version. If the photos really matter, copy the card first (there's an option for that).
+If the photos really matter, copy the card first (there's an option for that).
 
 ## If you just deleted something
 
@@ -51,8 +52,22 @@ Each file gets a mark, so you know what to expect:
 
 macOS 14 or newer.
 
-There's no ready-made download yet, that comes after the real card tests. For now you build it yourself.
-You need Xcode or the Command Line Tools (`xcode-select --install`).
+### Download, no Terminal needed
+
+**[Download SecondShot.dmg](https://github.com/OguzCayir/SecondShot/releases/download/v0.1.0/SecondShot.dmg)** (Apple Silicon and Intel)
+
+1. Open the file and drag SecondShot onto the Applications folder
+2. Open it from Applications. macOS says it can't check the app, press **Done** (not Move to Trash)
+3. Go to System Settings > Privacy & Security, scroll down to Security and press **Open Anyway** next to SecondShot. You only do this once
+
+The message is there because I'm a student and don't pay Apple for a developer account. It's also in the dmg as a text file.
+To check the download, compare `shasum -a 256 SecondShot.dmg` with the `.sha256` file on the [release page](https://github.com/OguzCayir/SecondShot/releases).
+
+It's an early version, the real card tests aren't finished.
+
+### Build it yourself
+
+You need Xcode or the Command Line Tools (`xcode-select --install`). There's no warning this way.
 
 ```bash
 git clone https://github.com/OguzCayir/SecondShot.git

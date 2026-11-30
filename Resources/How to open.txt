@@ -1,0 +1,19 @@
+How to install SecondShot
+
+1. Drag SecondShot onto the Applications folder in this window.
+
+2. Open it from Applications. macOS will say it can't check the app. Press Done, not Move to Trash.
+   (I'm a student and don't pay Apple for a developer account, that's the only reason for the message.)
+
+3. Open System Settings > Privacy & Security, scroll down to Security.
+   Next to the message about SecondShot press Open Anyway and confirm.
+   You only have to do this once.
+
+If you don't see Open Anyway, try to open the app again and go straight back to that page.
+
+Before you start:
+- Don't use the card any more, new photos can be written over the old ones
+- If it's an SD card, slide the lock switch on its side
+- Save the recovered photos on your Mac, not on the card
+
+https://github.com/OguzCayir/SecondShot
